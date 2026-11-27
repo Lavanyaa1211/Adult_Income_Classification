@@ -30,6 +30,10 @@ Machine Learning Repository.
 Dataset source:
 https://archive.ics.uci.edu/dataset/2/adult
 
+### Reason for Dataset Selection
+
+The Adult Income dataset was selected because it contains both numerical and categorical features, along with missing values and an imbalanced class distribution. These characteristics provide an opportunity to apply different data preprocessing techniques and understand their importance in classification. The dataset also has sufficient records to train, evaluate and compare the performance of the five classification models.
+
 ## 3. Data Preprocessing
 
 The following preprocessing steps were carried out:
