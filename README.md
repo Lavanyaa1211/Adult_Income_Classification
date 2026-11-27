@@ -61,6 +61,20 @@ lower-income category and 24% for the higher-income category.
 
 ## 4. Classification Models and Evaluation Results
 
+### Model Configurations
+
+The following configurations were used to train the five classification models.
+
+| Classification Model | Configuration |
+|---|---|
+| Logistic Regression | max_iter=1000 |
+| Decision Tree | random_state=42 |
+| K-Nearest Neighbors | n_neighbors=5 |
+| Gaussian Naive Bayes | Default parameters |
+| Random Forest | n_estimators=100, random_state=42, n_jobs=-1 |
+
+All five models were trained using the same preprocessed training dataset and evaluated using the same testing dataset.
+
 The five classification models were evaluated using
 Accuracy, AUC, Precision, Recall, F1 Score and MCC.
 
